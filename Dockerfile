@@ -1,5 +1,5 @@
 # Runtime image with crictl and required tools
-FROM ubuntu:24.04
+FROM ubuntu:26.04
 
 LABEL maintainer="Aviral Singh <aviral_s@mt.iitr.ac.in>"
 LABEL description="Packet Capture Controller for Antrea LFX Mentorship"
